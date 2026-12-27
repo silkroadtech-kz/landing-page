@@ -591,6 +591,42 @@
 			en: "Products, platforms, and digital systems we designed, built, or helped improve.",
 		},
 
+		/* ── Cases — IMBC ── */
+		"cases.imbc.title": {
+			ru: "Платформа развития нефтегазового машиностроения и локализации",
+			en: "Platform for developing local manufacturing of oil and gas equipment",
+		},
+		"cases.imbc.desc": {
+			ru: "Отраслевая B2B/B2G-система для реестра производителей, оценки поставщиков, прогнозов спроса и программ локализации. Многоролевые кабинеты с изоляцией данных, интеграция с внешними реестрами, каталоги с группировкой позиций, три языка и подготовка к продакшену.",
+			en: "A B2B/B2G platform for registering manufacturers, assessing suppliers, forecasting demand and managing localization programs. We integrated external registries, grouped catalog items by category and prepared the platform for deployment in three languages.",
+		},
+		"cases.imbc.b1": {
+			ru: "Многоролевые кабинеты и изоляция данных",
+			en: "Role-based workspaces and data isolation",
+		},
+		"cases.imbc.b2": {
+			ru: "Прогнозы спроса, верификация и локализация",
+			en: "Demand forecasts, supplier verification and localization",
+		},
+
+		/* ── Cases — KMG ── */
+		"cases.kmg.title": {
+			ru: "Платформа управления охраной труда для «КазМунайГаз»",
+			en: "Occupational health and safety platform for KazMunayGas",
+		},
+		"cases.kmg.desc": {
+			ru: "Специалисты по охране труда отслеживают прохождение периодических медицинских осмотров (ПМО), ведут учёт выдачи средств индивидуальной защиты (СИЗ) и контролируют выполнение запланированных мероприятий.",
+			en: "Safety teams track periodic medical examinations, record the personal protective equipment (PPE) issued to employees and monitor progress on planned safety measures.",
+		},
+		"cases.kmg.b1": {
+			ru: "Учёт медосмотров и выдачи СИЗ",
+			en: "Medical examination and PPE issuance records",
+		},
+		"cases.kmg.b2": {
+			ru: "Планирование и контроль мероприятий",
+			en: "Planning and tracking workplace safety measures",
+		},
+
 		/* ── Cases — Orkenlink ── */
 		"cases.orkenlink.title": {
 			ru: "LinkedIn для студентов — платформа поиска карьерных возможностей",
