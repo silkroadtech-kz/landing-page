@@ -175,7 +175,7 @@ html:has(.case-dialog[open]) { overflow: hidden; }
 	padding: 12px;
 }
 .case-dialog .case-gallery--phone .case-gallery__view {
-	width: min(80%, 268px, 29vh);
+	width: min(80%, 222px, 24vh);
 	border-radius: 24px;
 }
 .case-gallery--phone img { border-radius: inherit; }
@@ -218,7 +218,7 @@ html:has(.case-dialog[open]) { overflow: hidden; }
 	.case-dialog__details { order: 2; }
 	.case-dialog__link { width: 100%; gap: 8px; padding-inline: 10px; }
 	.case-gallery figcaption { font-size: 13px; gap: 8px; }
-	.case-dialog .case-gallery--phone .case-gallery__view { width: min(60%, 200px, 22vh); }
+	.case-dialog .case-gallery--phone .case-gallery__view { width: min(60%, 175px, 19vh); }
 	.case-gallery__view svg { left: 8px; top: 8px; width: 36px; height: 36px; padding: 9px; }
 	.case-gallery--phone img { border-radius: 16px; }
 	.case-gallery:not(.case-gallery--phone):has(.case-gallery__view:not([hidden])) { padding-top: 52px; }
