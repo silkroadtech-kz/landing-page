@@ -34,11 +34,12 @@ document.addEventListener('DOMContentLoaded', () => {
 				'The platform supports 16,000 users. Safety teams can track completed exams, PPE issued to workers and outstanding safety measures.'),
 			link: platform,
 			color: '#dceef6',
-			// Public HSE KMG screenshots: https://play.google.com/store/apps/details?id=kz.kmg.qorgau2
+			// Public HSE KMG screenshots: https://apps.apple.com/kz/app/hse-kmg/id6466582705
 			screens: [
-				['/assets/cases/screens/kmg-1.webp', t('Главный экран приложения', 'App home screen')],
-				['/assets/cases/screens/kmg-2.webp', t('Карта «Қорғау»', 'Qorgau card')],
-				['/assets/cases/screens/kmg-3.webp', t('Сообщение о происшествии', 'Incident report')]
+				['/assets/cases/screens/kmg-ios-2.webp', t('Главный экран приложения', 'App home screen')],
+				['/assets/cases/screens/kmg-ios-3.webp', t('Карта «Қорғау»', 'Qorgau card')],
+				['/assets/cases/screens/kmg-ios-4.webp', t('Анкета командируемого работника', 'Business trip questionnaire')],
+				['/assets/cases/screens/kmg-ios-1.webp', t('Вход в HSE KMG', 'HSE KMG sign-in')]
 			]
 		},
 		orkenlink: {

@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const ASSETS = ["assets/site.css", "assets/i18n.js"];
+const ASSETS = ["assets/site.css", "assets/i18n.js", "assets/case-dialog.css", "assets/case-dialog.js"];
 
 const version = (file) =>
 	createHash("sha1").update(readFileSync(join(root, file))).digest("hex").slice(0, 8);
