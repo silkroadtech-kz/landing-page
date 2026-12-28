@@ -615,8 +615,8 @@
 			en: "Occupational health and safety platform for KazMunayGas",
 		},
 		"cases.kmg.desc": {
-			ru: "Специалисты по охране труда отслеживают прохождение периодических медицинских осмотров (ПМО), ведут учёт выдачи средств индивидуальной защиты (СИЗ) и контролируют выполнение запланированных мероприятий.",
-			en: "Safety teams track periodic medical examinations, record the personal protective equipment (PPE) issued to employees and monitor progress on planned safety measures.",
+			ru: "Провели бизнес-анализ процессов охраны труда и разработали платформу для 16 000 пользователей с приложениями для Android и iOS. Специалисты отслеживают прохождение периодических медосмотров (ПМО), выдачу средств индивидуальной защиты (СИЗ) и выполнение мероприятий.",
+			en: "We analyzed workplace safety processes and built a platform for 16,000 users with Android and iOS apps. Safety teams track periodic medical examinations, the distribution of personal protective equipment (PPE) and progress on planned safety measures.",
 		},
 		"cases.kmg.b1": {
 			ru: "Учёт медосмотров и выдачи СИЗ",
